@@ -1,0 +1,14 @@
+void setup() {
+  // Initialisierung des digitalen Pins als Ausgang.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  // Schalte die LED ein
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(100); // Warte für 1 Sekunde
+
+  // Schalte die LED aus
+  digitalWrite(LED_BUILTIN, LOW);
+  delay(500); // Warte für 1 Sekunde
+}
